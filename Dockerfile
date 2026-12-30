@@ -16,6 +16,6 @@ RUN chown -R www-data:www-data /var/www/html
 USER www-data
 
 # Mettre en cache la config avec les variables Render puis démarrer Nginx + PHP-FPM
-CMD ["sh", "-c", "php artisan config:cache && php artisan route:cache && php artisan view:cache && /entrypoint"]
+CMD ["sh", "-c", "php artisan config:cache && php artisan route:cache && php artisan view:cache && /init"]
 
 # espace entre CMD et [] -> CMD [""] et "sh", "-c" pour éxecute plusieurs commande sue une ligne
